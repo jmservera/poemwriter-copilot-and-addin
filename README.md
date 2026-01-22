@@ -52,4 +52,5 @@ To check that your manifest file is valid:
 - From Microsoft 365 Agents Toolkit CLI: run command `atk validate` in your project directory.
 
 ## Known Issues
-- Publish is not supported for an Office add-in project now.# poemwriter-copilot-and-addin
+- Publish is not supported for an Office add-in project now.
+
